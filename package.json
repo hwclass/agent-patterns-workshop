@@ -1,0 +1,19 @@
+{
+  "name": "gdgocmarmara-agent-workshop",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "ROUNDS=2 node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@lightpanda/browser": "^1.2.0",
+    "ollama": "^0.6.3",
+    "puppeteer-core": "^24.43.0"
+  }
+}
